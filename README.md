@@ -42,13 +42,15 @@ The full recommended setup - inputs, responses and the trouble channel as three 
 
 ## Installation
 
-### HACS
+### HACS or the Marketplace
 
-1. HACS → Integrations → search for **OpenAlarm** → Download.
+OpenAlarm is in the HACS default list. From Home Assistant 2026.11, HACS is built in as the **Marketplace**, with the same listing.
+
+[![Open OpenAlarm in your Home Assistant](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=OpenAlarm&repository=homeassistant&category=integration)
+
+1. Settings → **Marketplace** (2026.11 and later) or HACS (earlier versions) → search for **OpenAlarm** → Download.
 2. Restart Home Assistant.
 3. Settings → Devices & Services → **Add Integration** → **OpenAlarm**.
-
-Until this repository is in the HACS default list, add it as a custom repository: HACS → three-dot menu → Custom repositories → `https://github.com/OpenAlarm/homeassistant`, category **Integration**.
 
 ### Manual
 
