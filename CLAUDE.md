@@ -1,6 +1,6 @@
 # OpenAlarm - Home Assistant integration
 
-The official [OpenAlarm](https://openalarm.io/) integration for Home Assistant,
+The official [OpenAlarm](https://www.openalarm.io/) integration for Home Assistant,
 distributed through HACS. This repository is public: the code, the commit
 history, and this file are all part of how OpenAlarm presents itself to the
 Home Assistant community. Write everything here to that standard.

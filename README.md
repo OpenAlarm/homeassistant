@@ -1,6 +1,6 @@
 # OpenAlarm for Home Assistant
 
-Arm, disarm and trigger your [OpenAlarm](https://openalarm.io/) alarms and panic buttons from Home Assistant automations.
+Arm, disarm and trigger your [OpenAlarm](https://www.openalarm.io/) alarms and panic buttons from Home Assistant automations.
 
 OpenAlarm tells the people you choose when your alarm goes off. This integration is the bridge: your automations decide *when* something has happened, OpenAlarm handles *who finds out and in what order*.
 
